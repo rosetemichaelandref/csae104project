@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MyApp</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Splash Screen -->
+  <section id="splash" class="screen">
+    <h1 class="logo">MyApp</h1>
+    <div class="loader"></div>
+    <p>Loading...</p>
+  </section>
+
+  <!-- Login Screen -->
+  <section id="login" class="screen hidden">
+    <form id="logForm" class="card">
+      <h2>Log in</h2>
+
+      <input name="email" type="email"
+        placeholder="Email" required>
+
+      <input name="password" type="password"
+        placeholder="Password" required>
+
+      <button type="submit">Log in</button>
+
+      <p id="logMsg" class="message"></p>
+
+      <a href="#" id="toRegister">
+        Create an account
+      </a>
+    </form>
+  </section>
+
+  <!-- Register Screen -->
+  <section id="register" class="screen hidden">
+    <form id="regForm" class="card">
+      <h2>Create Account</h2>
+
+      <input name="name" type="text"
+        placeholder="Full Name" required>
+
+      <input name="email" type="email"
+        placeholder="Email" required>
+
+      <input name="password" type="password"
+        placeholder="Password" minlength="6" required>
+
+      <button type="submit">Register</button>
+
+      <p id="regMsg" class="message"></p>
+
+      <a href="#" id="toLogin">
+        Already have an account? Log in
+      </a>
+    </form>
+  </section>
+
+  <!-- Home Page -->
+  <section id="home" class="screen hidden">
+
+    <header class="home-header">
+      <h1>MyApp</h1>
+
+      <button id="logout">Log out</button>
+    </header>
+
+    <div class="home-content">
+
+      <div class="welcome-box">
+        <h2 id="welcomeText">Welcome!</h2>
+        <p>Welcome to your home page.</p>
+      </div>
+
+      <h2 class="section-title">Dashboard</h2>
+
+      <div class="home-cards">
+
+        <div class="home-card">
+          <div class="card-icon">📊</div>
+          <h3>Dashboard</h3>
+          <p>View your activities and updates.</p>
+        </div>
+
+        <div class="home-card">
+          <div class="card-icon">👤</div>
+          <h3>Profile</h3>
+          <p>Manage your personal information.</p>
+        </div>
+
+        <div class="home-card">
+          <div class="card-icon">ℹ️</div>
+          <h3>About</h3>
+          <p>Learn more about MyApp.</p>
+        </div>
+
+      </div>
+
+    </div>
+
+    <footer>
+      <p>© 2026 MyApp. All rights reserved.</p>
+    </footer>
+
+  </section>
+
+  <!-- Theme Toggle -->
+  <button id="themeToggle" class="theme">Dark</button>
+
+  <script src="app.js"></script>
+
+</body>
+</html>
